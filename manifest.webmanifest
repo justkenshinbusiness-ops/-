@@ -1,0 +1,12 @@
+{
+  "name": "単語帳SRS",
+  "short_name": "単語帳SRS",
+  "start_url": "/tangocho-srs/",
+  "scope": "/tangocho-srs/",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
